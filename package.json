@@ -17,6 +17,6 @@
     "audit": "pnpm audit --audit-level high"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8"
+    "@biomejs/biome": "2.6.9"
   }
 }
